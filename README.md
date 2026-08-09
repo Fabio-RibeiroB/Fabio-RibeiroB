@@ -15,7 +15,7 @@
 
 Data Scientist enthusiastic about AI, Bayesian methods, and building intelligent systems.
 
-- 🌱 Currently learning **Multi-agent AI systems with CrewAI**
+- 🌱 Currently working through **TinyTorch** course
 - 🔭 Working on **Automated economic data collection and A/B testing frameworks**
 - 🤝 Looking to collaborate on **Open-source ML/Data Science tools**
 
