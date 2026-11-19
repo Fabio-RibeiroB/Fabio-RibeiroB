@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Fábio 👋</h1>
 
 <p align="center">
-  <em>Senior Data Scientist | TUI Group</em>
+  <em>Data Scientist | <a href="https://veriforce.com">Veriforce</a></em>
 </p>
 
 ---
