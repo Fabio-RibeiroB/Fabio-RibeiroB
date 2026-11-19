@@ -10,6 +10,9 @@
 
 <p align="left">
   <a href="https://www.linkedin.com/in/fabio-ribeiro-brady/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=LinkedIn&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://fabio.org.uk"><img src="https://img.shields.io/badge/-fabio.org.uk-3D3FD8?style=flat-square&logo=googlechrome&logoColor=white" alt="Website: fabio.org.uk"/></a>
+  <a href="https://finstats.fabio.org.uk"><img src="https://img.shields.io/badge/-FinStats-14213D?style=flat-square&logo=googleanalytics&logoColor=white" alt="FinStats"/></a>
+  <a href="https://sonic.fabio.org.uk"><img src="https://img.shields.io/badge/-Blog-21759B?style=flat-square&logo=WordPress&logoColor=white" alt="Blog"/></a>
 </p>
 
 
